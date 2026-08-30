@@ -1,8 +1,8 @@
 # Hi there, I'm Lens! 👋
 
 🎓 **Informatics Student** at Universitas Mulawarman  
-🤖 **Passionate about:** IoT & Robotics
-⚙️ **Currently Exploring:** ESP32, ESP8266 & ARDUINO
+🤖 **Passionate about:** IoT & Robotics  
+⚙️ **Currently Exploring:** ESP32, ESP8266 & ARDUINO  
 
 ---
 
@@ -41,10 +41,9 @@
 
 <img src="https://ghstats.dev/api/card?username=Lennss&theme=rosepine&hide_title=true&border_radius=15&size=compact" alt="GitHub Stats Card" />
 
-
 ---
 
 ### 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/hafizal-asfa-wadhiah-4896a4289)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](hafizalasfawadhiah4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafizal-asfa-wadhiah-4896a4289)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hafizalasfawadhiah4@gmail.com)
