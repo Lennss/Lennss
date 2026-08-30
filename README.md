@@ -1,7 +1,7 @@
 # Hi there, I'm Hafizal Asfa! 👋
 
 🎓 **Informatics Student** at Universitas Mulawarman  
-🤖 **Passionate about:** IoT, Robotics, Embedded Systems & Automation  
+🤖 **Passionate about:** IoT & Robotics 
 ⚙️ **Currently Exploring:** ESP32, ESP8266 & Arduino  
 
 ---
