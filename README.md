@@ -1,4 +1,4 @@
-# Hi there, I'm Lens! 👋
+# About Me 👋
 
 🎓 **Informatics Student** at Universitas Mulawarman  
 🤖 **Passionate about:** IoT & Robotics  
