@@ -1,7 +1,7 @@
 # Hi there, I'm Lens
 
 🎓 **Informatics Student** at Universitas Mulawarman  
-🤖 **Passionate about:** IoT & Robotics 
+🤖 **Passionate about:** IoT & Robotics
 ⚙️ **Currently Exploring:** ESP32, ESP8266 & Arduino  
 
 ---
