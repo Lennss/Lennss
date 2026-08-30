@@ -1,4 +1,4 @@
-# Hi there, I'm Hafizal Asfa! 👋
+# Hi there, I'm Lens
 
 🎓 **Informatics Student** at Universitas Mulawarman  
 🤖 **Passionate about:** IoT & Robotics 
